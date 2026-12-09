@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de diseño de Rescate Animal">
+    <title>Design System | Rescate Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="brand">
+                <span class="brand-icon"></span>
+                <div>
+                    <h1>Sistema de Control de Rescates y Adopciones</h1>
+                    <p>Refugio de animales - Cuidamos y protegemos la vida animal</p>
+                </div>
+            </div>
+            <span class="version">Design System</span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="section-tag">Sistema de Rescates</span>
+            <h2>Componentes visuales</h2>
+            <p>
+                Colección de elementos visuales que establecen
+                la identidad y los estilos del sistema de rescate animal.
+            </p>
+        </section>
+
+        <!--Colores a utilizar para el sistema -->
+        <section class="section">
+            <h2>01. Paleta de colores</h2>
+            <p class="section-description">
+                Colores principales y complementarios del proyecto.
+            </p>
+
+            <div class="color-grid">
+                <div class="color-item">
+                    <div class="color-box primary-color"></div>
+                    <strong>Primario</strong>
+                    <span>#386641</span>
+                </div>
+
+                <div class="color-item">
+                    <div class="color-box secondary-color"></div>
+                    <strong>Secundario</strong>
+                    <span>#A7C957</span>
+                </div>
+
+                <div class="color-item">
+                    <div class="color-box success-color"></div>
+                    <strong>Éxito</strong>
+                    <span>#6A994E</span>
+                </div>
+
+                <div class="color-item">
+                    <div class="color-box danger-color"></div>
+                    <strong>Peligro</strong>
+                    <span>#BC4749</span>
+                </div>
+
+                <div class="color-item">
+                    <div class="color-box warning-color"></div>
+                    <strong>Advertencia</strong>
+                    <span>#F2CC8F</span>
+                </div>
+
+                <div class="color-item">
+                    <div class="color-box background-color"></div>
+                    <strong>Fondo</strong>
+                    <span>#F4F1DE</span>
+                </div>
+            </div>
+        </section>
+
+        <!--Botones -->
+        <section class="section">
+            <h2>02. Botones</h2>
+            <p class="section-description">
+                Botones reutilizables para las diferentes acciones del sistema.
+            </p>
+
+            <div class="component-box">
+                <div class="button-group">
+                    <button class="btn btn-primary" type="button">
+                        Reportar rescate
+                    </button>
+
+                    <button class="btn btn-secondary" type="button">
+                        Ver información
+                    </button>
+
+                    <button class="btn btn-danger" type="button">
+                        Eliminar reporte
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!--Formularios-->
+        <section class="section">
+            <h2>03. Formularios</h2>
+            <p class="section-description">
+                Campos de entrada y listas desplegables para registrar información.
+            </p>
+
+            <div class="component-box">
+                <form class="demo-form">
+
+                    <div class="form-group">
+                        <label for="nombre">Nombre del animal</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            placeholder="Ej. Pelusa"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipo">Tipo de animal</label>
+                        <select id="tipo">
+                            <option value="">Seleccione una opción</option>
+                            <option>Perro</option>
+                            <option>Gato</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ubicacion">Ubicación</label>
+                        <input
+                            type="text"
+                            id="ubicacion"
+                            placeholder="Ingrese la ubicación"
+                        >
+                    </div>
+
+                    <button class="btn btn-primary" type="button">
+                        Guardar información
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+        <!--Tarjetas-->
+        <section class="section">
+            <h2>04. Tarjetas (Cards)</h2>
+            <p class="section-description">
+                Tarjetas para presentar información de los animales reportados.
+            </p>
+
+            <div class="card-grid">
+                <article class="animal-card">
+                    <div class="animal-image" role="img"
+                         aria-label="Representación de un perro rescatado">
+                    </div>
+
+                    <div class="animal-content">
+                        <div class="card-top">
+                            <h3>Max</h3>
+                            <span class="badge badge-high">Urgencia alta</span>
+                        </div>
+
+                        <p>
+                            Perro encontrado en situación de abandono
+                            y necesita atención.
+                        </p>
+
+                        <p class="location">Parque Central</p>
+
+                        <button class="btn btn-primary btn-full" type="button">
+                            Ver detalles
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!--Alertas y Badges -->
+        <section class="section">
+            <h2>05. Alertas y etiquetas</h2>
+            <p class="section-description">
+                Indicadores visuales para identificar la urgencia y el estado
+                de los rescates.
+            </p>
+
+            <div class="component-box">
+                <h3 class="subheading">Nivel de urgencia</h3>
+
+                <div class="badge-group">
+                    <span class="badge badge-high">Alta</span>
+                    <span class="badge badge-medium">Media</span>
+                    <span class="badge badge-low">Baja</span>
+                </div>
+
+                <h3 class="subheading">Estado del reporte</h3>
+
+                <div class="badge-group">
+                    <span class="badge badge-pending">Pendiente</span>
+                    <span class="badge badge-approved">Atendido</span>
+                    <span class="badge badge-rejected">Rechazado</span>
+                </div>
+
+                <div class="alert alert-success">
+                    ✓ El reporte se ha registrado correctamente.
+                </div>
+
+                <div class="alert alert-warning">
+                    ⚠ El reporte necesita más información.
+                </div>
+
+                <div class="alert alert-danger">
+                    ✕ No se pudo procesar el reporte.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Contacto: refugio.jessica@gmail.com</p>
+        <p>&copy; 2026 Sistema de Control de Rescates y Adopciones</p>
+    </footer>
+
+</body>
+</html>
