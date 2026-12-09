@@ -3,81 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulta y seguimiento de animales rescatados">
     <title>Casos de rescate | Sistema de Rescates</title>
+    <link rel="stylesheet" href="design-system/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Casos de rescate registrados</h1>
-        <p>Consulta y seguimiento de animales rescatados</p>
+    <header class="header">
+        <div class="container header-content">
+            <div class="brand">
+                <span class="brand-icon"></span>
+                <div>
+                    <h1>Sistema de Control de Rescates y Adopciones</h1>
+                    <p>Refugio de animales - Cuidamos y protegemos la vida animal</p>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <nav aria-label="Navegación principal">
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar animal</a></li>
-            <li><a href="rescates.html">Casos de rescate</a></li>
-        </ul>
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar animal</a></li>
+                <li><a href="rescates.html" class="nav-link active" aria-current="page">Casos de rescate</a></li>
+            </ul>
+        </div>
     </nav>
 
-    <main>
-        <section>
-            <h2>Listado de casos</h2>
-            <p>
-                En esta sección se muestran ejemplos de casos registrados
-                y el estado actual de su atención.
-            </p>
+    <main class="container page-main">
 
-            <table>
-                <caption>Registro de animales rescatados</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Código</th>
-                        <th scope="col">Nombre provisional</th>
-                        <th scope="col">Categoría</th>
-                        <th scope="col">Urgencia</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-                    <tr>
-                        <td>CR-001</td>
-                        <td>Firulais</td>
-                        <td>Perro</td>
-                        <td>Alta</td>
-                        <td>En tratamiento</td>
-                    </tr>
-
-                    <tr>
-                        <td>CR-002</td>
-                        <td>Pelusa</td>
-                        <td>Gato</td>
-                        <td>Media</td>
-                        <td>En recuperación</td>
-                    </tr>
-
-                    <tr>
-                        <td>CR-003</td>
-                        <td>Animal silvestre 01</td>
-                        <td>Fauna silvestre</td>
-                        <td>Baja</td>
-                        <td>Rescatado</td>
-                    </tr>
-                </tbody>
-            </table>
+        <section class="page-section">
+            <div class="section-tag">Seguimiento</div>
+            <h2>Casos de rescate registrados</h2>
+            <p>Consulta y seguimiento de animales rescatados.</p>
         </section>
 
-        <section>
+        <section class="table-card">
+            <h2>Listado de casos</h2>
+            
+
+            <div class="table-responsive">
+                <table class="rescue-table">
+                    <caption>Registro de animales rescatados</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Código</th>
+                            <th scope="col">Nombre provisional</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Urgencia</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Código">CR-001</td>
+                            <td data-label="Nombre provisional">Firulais</td>
+                            <td data-label="Categoría">Perro</td>
+                            <td data-label="Urgencia"><span class="badge badge-high">Alta</span></td>
+                            <td data-label="Estado">En tratamiento</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Código">CR-002</td>
+                            <td data-label="Nombre provisional">Pelusa</td>
+                            <td data-label="Categoría">Gato</td>
+                            <td data-label="Urgencia"><span class="badge badge-medium">Media</span></td>
+                            <td data-label="Estado">En recuperación</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Código">CR-003</td>
+                            <td data-label="Nombre provisional">Animal silvestre 01</td>
+                            <td data-label="Categoría">Fauna silvestre</td>
+                            <td data-label="Urgencia"><span class="badge badge-low">Baja</span></td>
+                            <td data-label="Estado">Rescatado</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="register-section">
             <h2>Registrar otro caso</h2>
             <p>Si encontraste un animal que necesita ayuda, registra su información.</p>
-            <a href="reportar.html">Ir al formulario de rescate</a>
+            <a href="reportar.html" class="btn btn-primary">Ir al formulario de rescate</a>
         </section>
+
     </main>
 
-    <footer>
-        <p>Contacto: refugio.jessica@gmail.com</p>
-        <p>&copy; 2026 Sistema de Control de Rescates y Adopciones</p>
+    <footer class="footer">
+        <div class="container">
+            <p>Contacto: refugio.jessica@gmail.com</p>
+            <p>© 2026 Sistema de Control de Rescates y Adopciones</p>
+        </div>
     </footer>
 
 </body>
