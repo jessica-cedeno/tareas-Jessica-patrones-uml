@@ -4,62 +4,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio | Sistema de Rescates</title>
+    <meta name="description" content="Sistema de Control de Rescates y Adopciones">
+    <title>Inicio | Sistema de Control de Rescates y Adopciones</title>
+    <link rel="stylesheet" href="design-system/style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Sistema de Control de Rescates y Adopciones</h1>
-        <p>Refugio de animales - Cuidamos y protegemos la vida animal</p>
+    <header class="header">
+        <div class="container header-content">
+            <div class="brand">
+                <span class="brand-icon" aria-hidden="true"></span>
+                <div>
+                    <h1>Sistema de Control de Rescates y Adopciones</h1>
+                    <p>Refugio de animales - Cuidamos y protegemos la vida animal</p>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <nav aria-label="Navegación principal">
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar animal</a></li>
-            <li><a href="rescates.html">Casos de rescate</a></li>
-        </ul>
+    <nav class="main-nav" aria-label="Navegación principal">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active" aria-current="page">Inicio</a></li>
+                <li><a href="reportar.html" class="nav-link">Reportar animal</a></li>
+                <li><a href="rescates.html" class="nav-link">Casos de rescate</a></li>
+            </ul>
+        </div>
     </nav>
 
-    <main>
-        <section>
+    <main class="container dashboard-main">
+
+        <section class="welcome-section">
+            <span class="section-tag">SISTEMA DE RESCATES</span>
             <h2>Bienvenido al refugio</h2>
+
             <p>
                 Este sistema permite registrar animales rescatados,
                 consultar los casos y facilitar el seguimiento de su atención.
             </p>
+
             <p>
                 Nuestro objetivo es organizar la información de los rescates
                 y contribuir a una gestión responsable de los animales.
             </p>
         </section>
 
-        <section>
+        <section class="dashboard-section">
             <h2>Resumen del refugio</h2>
 
-            <article>
-                <h3>Registro de rescates</h3>
-                <p>Permite ingresar información de nuevos animales encontrados.</p>
-                <a href="reportar.html">Registrar un rescate</a>
-            </article>
+            <div class="dashboard-grid">
 
-            <article>
-                <h3>Casos registrados</h3>
-                <p>Permite consultar los casos y sus estados de atención.</p>
-                <a href="rescates.html">Consultar rescates</a>
-            </article>
+                <article class="dashboard-card">
+                    <div class="dashboard-icon" aria-hidden="true">🐾</div>
+                    <h3>Registro de rescates</h3>
+                    <p>
+                        Permite ingresar información de nuevos animales encontrados.
+                    </p>
+                    <a href="reportar.html" class="btn btn-primary">
+                        Registrar un rescate
+                    </a>
+                </article>
 
-            <article>
-                <h3>Seguimiento de animales</h3>
-                <p>
-                    Los casos pueden pasar por estados como rescatado,
-                    en tratamiento, disponible para adopción y adoptado.
-                </p>
-            </article>
+                <article class="dashboard-card">
+                    <div class="dashboard-icon" aria-hidden="true">📋</div>
+                    <h3>Casos registrados</h3>
+                    <p>
+                        Permite consultar los casos y sus estados de atención.
+                    </p>
+                    <a href="rescates.html" class="btn btn-secondary">
+                        Consultar rescates
+                    </a>
+                </article>
+
+                <article class="dashboard-card">
+                    <div class="dashboard-icon" aria-hidden="true">❤️</div>
+                    <h3>Seguimiento de animales</h3>
+                    <p>
+                        Los casos pueden pasar por estados como rescatado,
+                        en tratamiento, disponible para adopción y adoptado.
+                    </p>
+                    <a href="rescates.html" class="btn btn-primary">
+                        Ver seguimiento
+                    </a>
+                </article>
+
+            </div>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="footer">
         <p>Contacto: refugio.jessica@gmail.com</p>
         <p>&copy; 2026 Sistema de Control de Rescates y Adopciones</p>
     </footer>
